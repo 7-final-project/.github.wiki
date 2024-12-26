@@ -2,6 +2,14 @@
 <h1>🧩 Ground Rule</h1>
 <details>
 <summary>
+  📌 Team Rule
+</summary>
+<ul>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Git-Commit-Convention">rule</a></li>
+</ul>
+</details>
+<details>
+<summary>
   📌 Convention
 </summary>
 <br>
