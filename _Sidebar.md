@@ -4,6 +4,7 @@
 <summary>
   📌 Team Rule
 </summary>
+<br/>
 <ul>
  <li><a href="https://github.com/7-final-project/.github/wiki/Rule">Rule</a></li>
 </ul>
