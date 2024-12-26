@@ -6,20 +6,20 @@
 </summary>
 <br>
 <ul>
- <li><a href="">Git Commit Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Git-Commit-Convention">Git Commit Convention</a></li>
 </ul>
 <ul>
- <li><a href="">Pull Request Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Pull-Request-Convention">Pull Request Convention</a></li>
 </ul>
 <ul>
- <li><a href="">Branch Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Branch-Convention">Branch Convention</a></li>
 </ul>
 <ul>
- <li><a href="">Code Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Code-Convention">Code Convention</a></li>
 </ul>
 <ul>
- <li><a href="">DTO Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/DTO-Convention">DTO Convention</a></li>
 </ul>
 <ul>
- <li><a href="">Package Convention</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Package-Convention">Package Convention</a></li>
 </ul>
