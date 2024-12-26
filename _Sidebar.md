@@ -5,7 +5,7 @@
   📌 Team Rule
 </summary>
 <ul>
- <li><a href="https://github.com/7-final-project/.github/wiki/Git-Commit-Convention">rule</a></li>
+ <li><a href="https://github.com/7-final-project/.github/wiki/Rule">Rule</a></li>
 </ul>
 </details>
 <details>
