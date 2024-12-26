@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/7-final-project/.github/wiki">Home</a></h1>
 <h1>⚙️ Feature Assignments</h1>
 <ul>
- <li>📌 <a href="">Functions</a></li>
+ <li>📌 <a href="https://github.com/7-final-project/.github/wiki/Functions">Functions</a></li>
 </ul>
 <h1>🧩 Ground Rule</h1>
 <details>
