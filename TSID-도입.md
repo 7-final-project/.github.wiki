@@ -1,6 +1,8 @@
 TSID는 기존의 UUID를 대체할 목적으로 설계된 최소 크기의 랜덤 문자열로, 생성 시간 순으로 정렬이 가능한 것이 주요 특징입니다. <br/>
 이러한 특징은 특히 데이터베이스에서 AUTO INCREMENT ID를 대체하는 데 적합합니다.
+
 ---
+
 ### **TSID(Time-Sorted Unique Identifier)를 선택한 이유**
 
 1. **공간 효율성**
