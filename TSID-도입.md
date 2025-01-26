@@ -27,7 +27,9 @@ TSID는 기존의 UUID를 대체할 목적으로 설계된 최소 크기의 랜�
     
 
 => 이러한 이유로, **TSID가 PostgreSQL 기반 시스템에서 UUID 대비 더 나은 성능과 효율성을 제공**하며, **데이터베이스 설계와 운영의 최적화를 위해 적합한 선택**이라고 판단했습니다.
+
 ---
+
 참고 자료
 - https://velog.io/@ssssujini99/%EA%B0%9C%EB%B0%9C-idPK-%EC%A7%81%EC%A0%91%ED%95%A0%EB%8B%B9-%EC%A0%84%EB%9E%B5-Random-UUID-TSID-%EA%B0%81%EA%B0%81-%EB%B9%84%EA%B5%90%EB%B6%84%EC%84%9D
 - https://blog.chulgil.me/tsid/
